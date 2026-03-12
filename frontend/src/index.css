@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    @apply bg-navy text-slate-100 font-sans antialiased;
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #0A1628; }
+  ::-webkit-scrollbar-thumb { background: #1a2f5e; border-radius: 3px; }
+}
+
+@layer components {
+  .card {
+    @apply bg-navy-mid border border-white/10 rounded-lg;
+  }
+  .btn-primary {
+    @apply bg-gold text-navy font-semibold text-sm px-5 py-2.5 rounded
+           hover:bg-gold-light transition-colors duration-150;
+  }
+  .btn-secondary {
+    @apply border border-white/20 text-slate-300 text-sm px-5 py-2.5 rounded
+           hover:border-white/40 transition-colors duration-150;
+  }
+  .input {
+    @apply bg-navy-light border border-white/15 text-white text-sm px-3 py-2.5 rounded
+           focus:outline-none focus:border-gold/50 placeholder-slate-500 w-full;
+  }
+  .label {
+    @apply text-xs font-mono text-slate-400 uppercase tracking-wider mb-1 block;
+  }
+  .badge {
+    @apply text-xs font-mono px-2.5 py-1 rounded-full;
+  }
+}
